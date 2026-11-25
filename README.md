@@ -109,33 +109,46 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Agenthealthmonitor Xyz Agentic Access](https://apis.io/agentic-access/agenthealthmonitor-xyz/agenthealthmonitor-xyz-agentic-access/)
+- [Agent Health Monitor Agentic Access](https://apis.io/agentic-access/agenthealthmonitor-xyz/agenthealthmonitor-xyz-agentic-access/)
 
 #### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Agenthealthmonitor Xyz Openapi Overlay](https://apis.io/overlays/agenthealthmonitor-xyz/agenthealthmonitor-xyz-openapi-overlay/)
-- [Agenthealthmonitor Xyz Verify Openapi Overlay](https://apis.io/overlays/agenthealthmonitor-xyz/agenthealthmonitor-xyz-verify-openapi-overlay/)
+- [Agent Health Monitor Openapi Overlay](https://apis.io/overlays/agenthealthmonitor-xyz/agenthealthmonitor-xyz-openapi-overlay/)
+- [Agent Health Monitor Verify Openapi Overlay](https://apis.io/overlays/agenthealthmonitor-xyz/agenthealthmonitor-xyz-verify-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agent Health Monitor API Rules](https://apis.io/rules/agenthealthmonitor-xyz/agenthealthmonitor-xyz-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Agenthealthmonitor Xyz Authentication](https://apis.io/security/agenthealthmonitor-xyz/agenthealthmonitor-xyz-authentication/)
-- [Agenthealthmonitor Xyz Domain Security](https://apis.io/security/agenthealthmonitor-xyz/agenthealthmonitor-xyz-domain-security/)
+- [Agent Health Monitor Authentication](https://apis.io/security/agenthealthmonitor-xyz/agenthealthmonitor-xyz-authentication/)
+- [Agent Health Monitor Domain Security](https://apis.io/security/agenthealthmonitor-xyz/agenthealthmonitor-xyz-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Agenthealthmonitor Xyz Plans Pricing](https://apis.io/plans/agenthealthmonitor-xyz/agenthealthmonitor-xyz-plans-pricing/)
+- [Agent Health Monitor Plans Pricing](https://apis.io/plans/agenthealthmonitor-xyz/agenthealthmonitor-xyz-plans-pricing/)
+- [Agent Health Monitor Price Estimates](https://apis.io/plans/agenthealthmonitor-xyz/agenthealthmonitor-xyz-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Agenthealthmonitor Xyz Rate Limits](https://apis.io/rate-limits/agenthealthmonitor-xyz/agenthealthmonitor-xyz-rate-limits/)
+- [Agent Health Monitor Rate Limits](https://apis.io/rate-limits/agenthealthmonitor-xyz/agenthealthmonitor-xyz-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Agent Health Monitor Finops](https://apis.io/finops/agenthealthmonitor-xyz/agenthealthmonitor-xyz-finops/)
 
 ## Where to find this API
 
@@ -153,18 +166,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.1** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 48.8 |
-| Contract governance | 18.2 |
-| Operational transparency | 18.4 |
-| Developer ergonomics | 73.2 |
-| Access clarity | 55.3 |
+| Contract quality | 53.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 67.3 |
+| Access clarity | 46.8 |
 
-**Agent readiness 32.6** — agent-ready
+**Agent readiness 31.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,8 +202,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 15.2** — Payments
+**Regulatory alignment 9.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agenthealthmonitor-xyz/](https://apis.io/providers/agenthealthmonitor-xyz/).
 
